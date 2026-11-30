@@ -1,0 +1,9 @@
+raw_data/
+reference/
+data/
+results/
+*.sam
+*.bam
+*.bai
+*.mpileup
+*.vcf
